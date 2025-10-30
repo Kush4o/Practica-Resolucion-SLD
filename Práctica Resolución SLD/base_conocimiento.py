@@ -13,6 +13,7 @@ LICENCIAS = {
         ('es_ciudadano', 'mario'),
         ('es_ciudadano', 'manuel'),
         ('es_ciudadano', 'pancracio'),
+        ('es_ciudadano', 'daniela'),
         ('necesita_tramite', 'manuel', 'antecedentes'),
         ('necesita_tramite', 'pancracio', 'defuncion'),
         ('necesita_tramite', 'mario', 'matrimonio'),
